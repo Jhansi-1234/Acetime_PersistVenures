@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "97948951829",
+    "project_id": "aisocialapp-9c833",
+    "storage_bucket": "aisocialapp-9c833.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:97948951829:android:241ce3b2ffd15ac6dcb51c",
+        "android_client_info": {
+          "package_name": "com.example.aisocialapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXQxQC1d7QSoP3GxvKo_xMRIdUctaBkUI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
